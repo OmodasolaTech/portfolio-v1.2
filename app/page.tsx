@@ -1,9 +1,27 @@
+import Image from "next/image";
 import { SiteHeader } from "@/components/SiteHeader";
+import { Hero } from "@/components/Hero";
+import { About } from "@/components/About";
 
 export default function HomePage() {
   return (
-    <main className="app-shell" aria-label="Portfolio foundation">
+    <main className="app-shell" aria-label="Portfolio">
       <SiteHeader />
+      <div className="hero-about-scene">
+        <div className="hero-about-scene__media">
+          <Image
+            src="/assets/images/hero-image.jpg"
+            alt=""
+            fill
+            priority
+            className="hero-about-scene__image"
+            sizes="100vw"
+          />
+          <div className="hero-about-scene__overlay" aria-hidden="true" />
+        </div>
+        <Hero />
+        <About />
+      </div>
     </main>
   );
 }
