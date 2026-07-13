@@ -1,0 +1,134 @@
+/* [project]/app/globals.css [app-client] (css) */
+:root {
+  --lightningcss-light: ;
+  --lightningcss-dark: initial;
+  color-scheme: dark;
+  --color-bg: #0b0d12;
+  --color-surface: #171a21;
+  --color-text: #f5f3ef;
+  --color-text-secondary: #b7bdc9;
+  --color-accent: #8a8cff;
+  --font-body: "Inter", "Segoe UI", sans-serif;
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --space-0: 0;
+  --space-1: .25rem;
+  --space-2: .5rem;
+  --space-3: .75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --container-max: 1440px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  min-height: 100vh;
+  font-family: var(--font-body);
+  background: var(--color-bg);
+  color: var(--color-text);
+  margin: 0;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.app-shell {
+  background: linear-gradient(#0b0d12fa 0%, #0b0d12 100%);
+  min-height: 100vh;
+}
+
+.site-header {
+  z-index: 50;
+  padding: var(--space-4) var(--space-5);
+  position: sticky;
+  top: 0;
+}
+
+.site-header__inner {
+  max-width: var(--container-max);
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-4);
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+  background: #0f1118b8;
+  border: 1px solid #ffffff14;
+  border-radius: 999px;
+  margin: 0 auto;
+  padding: 1rem 1.25rem;
+  display: flex;
+}
+
+.site-header__brand {
+  justify-content: center;
+  align-items: center;
+  display: inline-flex;
+}
+
+.site-header__logo {
+  width: auto;
+  height: 2.5rem;
+  display: block;
+}
+
+.site-header__nav ul {
+  align-items: center;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+}
+
+.site-header__nav a, .site-header__cta {
+  color: var(--color-text-secondary);
+  font-size: .95rem;
+  transition: color .18s;
+}
+
+.site-header__nav a:hover, .site-header__nav a:focus-visible, .site-header__cta:hover, .site-header__cta:focus-visible {
+  color: var(--color-text);
+}
+
+.site-header__cta {
+  color: var(--color-accent);
+}
+
+@media (max-width: 768px) {
+  .site-header {
+    padding: var(--space-3);
+  }
+
+  .site-header__inner {
+    border-radius: 1.25rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .site-header__nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+  }
+}
+
+/*# sourceMappingURL=app_globals_0yg4wg8.css.map*/

@@ -1,0 +1,572 @@
+{
+  "metadata": {
+    "name": "Editorial Design System",
+    "version": "1.0.0",
+    "description": "Production design tokens for a premium editorial, minimal, calm, design-forward interface.",
+    "schema": "design-tokens/1.0",
+    "unit": "px",
+    "colorFormat": "hex",
+    "direction": "ltr",
+    "sourceOfTruth": true,
+    "tokenNaming": "kebab-case-namespaced"
+  },
+  "theme": {
+    "default": "dark",
+    "colorScheme": "dark",
+    "supportsLightMode": false,
+    "semantic": {
+      "background": {
+        "base": "{colors.neutral.900}",
+        "raised": "{colors.neutral.850}",
+        "raised-2": "{colors.neutral.800}",
+        "sunken": "{colors.neutral.950}",
+        "inverse": "{colors.neutral.50}"
+      },
+      "surface": {
+        "default": "{colors.neutral.850}",
+        "muted": "{colors.neutral.800}",
+        "hover": "{colors.neutral.800}",
+        "overlay": "{colors.alpha.ink-70}"
+      },
+      "text": {
+        "primary": "{colors.neutral.50}",
+        "secondary": "{colors.neutral.300}",
+        "tertiary": "{colors.neutral.500}",
+        "disabled": "{colors.neutral.600}",
+        "inverse": "{colors.neutral.900}",
+        "accent": "{colors.accent.500}",
+        "on-accent": "{colors.neutral.50}"
+      },
+      "border": {
+        "default": "{colors.neutral.750}",
+        "subtle": "{colors.neutral.800}",
+        "strong": "{colors.neutral.600}",
+        "focus": "{colors.accent.500}"
+      },
+      "accent": {
+        "default": "{colors.accent.500}",
+        "muted": "{colors.accent.800}",
+        "subtle": "{colors.accent.900}"
+      },
+      "state": {
+        "positive": "{colors.functional.positive}",
+        "caution": "{colors.functional.caution}",
+        "critical": "{colors.functional.critical}",
+        "info": "{colors.accent.500}"
+      },
+      "link": {
+        "default": "{colors.accent.500}",
+        "hover": "{colors.accent.400}",
+        "visited": "{colors.accent.600}"
+      }
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "display": "'Newsreader', 'Georgia', 'Times New Roman', serif",
+      "heading": "'Newsreader', 'Georgia', 'Times New Roman', serif",
+      "body": "'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+      "label": "'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+      "mono": "'Geist Mono', ui-monospace, 'SFMono-Regular', 'Menlo', monospace"
+    },
+    "fontWeight": {
+      "light": 300,
+      "regular": 400,
+      "medium": 500,
+      "semibold": 600
+    },
+    "letterSpacing": {
+      "tighter": "-0.025em",
+      "tight": "-0.018em",
+      "normal": "0em",
+      "wide": "0.04em",
+      "wider": "0.08em",
+      "widest": "0.16em"
+    },
+    "lineHeight": {
+      "none": 1,
+      "tight": 1.1,
+      "snug": 1.22,
+      "base": 1.5,
+      "relaxed": 1.65,
+      "loose": 1.8
+    },
+    "fontSize": {
+      "xs": "12px",
+      "sm": "13px",
+      "base": "15px",
+      "md": "17px",
+      "lg": "19px",
+      "xl": "22px",
+      "2xl": "26px",
+      "3xl": "32px",
+      "4xl": "40px",
+      "5xl": "52px",
+      "6xl": "64px",
+      "7xl": "80px",
+      "8xl": "104px",
+      "9xl": "128px"
+    },
+    "fluid": {
+      "display-1": "clamp(52px, 8vw, 104px)",
+      "display-2": "clamp(40px, 6vw, 80px)",
+      "heading-1": "clamp(34px, 5vw, 64px)",
+      "heading-2": "clamp(30px, 4vw, 46px)",
+      "heading-3": "clamp(24px, 3vw, 34px)"
+    },
+    "styles": {
+      "display-1": {
+        "fontFamily": "{typography.fontFamily.display}",
+        "fontSize": "{typography.fluid.display-1}",
+        "fontWeight": "{typography.fontWeight.regular}",
+        "lineHeight": "{typography.lineHeight.tight}",
+        "letterSpacing": "{typography.letterSpacing.tighter}"
+      },
+      "display-2": {
+        "fontFamily": "{typography.fontFamily.display}",
+        "fontSize": "{typography.fluid.display-2}",
+        "fontWeight": "{typography.fontWeight.regular}",
+        "lineHeight": "{typography.lineHeight.tight}",
+        "letterSpacing": "{typography.letterSpacing.tighter}"
+      },
+      "heading-1": {
+        "fontFamily": "{typography.fontFamily.heading}",
+        "fontSize": "{typography.fluid.heading-1}",
+        "fontWeight": "{typography.fontWeight.regular}",
+        "lineHeight": "{typography.lineHeight.tight}",
+        "letterSpacing": "{typography.letterSpacing.tight}"
+      },
+      "heading-2": {
+        "fontFamily": "{typography.fontFamily.heading}",
+        "fontSize": "{typography.fluid.heading-2}",
+        "fontWeight": "{typography.fontWeight.regular}",
+        "lineHeight": "{typography.lineHeight.snug}",
+        "letterSpacing": "{typography.letterSpacing.tight}"
+      },
+      "heading-3": {
+        "fontFamily": "{typography.fontFamily.heading}",
+        "fontSize": "{typography.fluid.heading-3}",
+        "fontWeight": "{typography.fontWeight.regular}",
+        "lineHeight": "{typography.lineHeight.snug}",
+        "letterSpacing": "{typography.letterSpacing.normal}"
+      },
+      "body-large": {
+        "fontFamily": "{typography.fontFamily.body}",
+        "fontSize": "{typography.fontSize.md}",
+        "fontWeight": "{typography.fontWeight.regular}",
+        "lineHeight": "{typography.lineHeight.relaxed}",
+        "letterSpacing": "{typography.letterSpacing.normal}"
+      },
+      "body-base": {
+        "fontFamily": "{typography.fontFamily.body}",
+        "fontSize": "{typography.fontSize.base}",
+        "fontWeight": "{typography.fontWeight.regular}",
+        "lineHeight": "{typography.lineHeight.base}",
+        "letterSpacing": "{typography.letterSpacing.normal}"
+      },
+      "body-small": {
+        "fontFamily": "{typography.fontFamily.body}",
+        "fontSize": "{typography.fontSize.sm}",
+        "fontWeight": "{typography.fontWeight.regular}",
+        "lineHeight": "{typography.lineHeight.base}",
+        "letterSpacing": "{typography.letterSpacing.normal}"
+      },
+      "body-quote": {
+        "fontFamily": "{typography.fontFamily.display}",
+        "fontSize": "{typography.fontSize.2xl}",
+        "fontWeight": "{typography.fontWeight.light}",
+        "lineHeight": "{typography.lineHeight.snug}",
+        "letterSpacing": "{typography.letterSpacing.tight}",
+        "fontStyle": "italic"
+      },
+      "label": {
+        "fontFamily": "{typography.fontFamily.label}",
+        "fontSize": "{typography.fontSize.sm}",
+        "fontWeight": "{typography.fontWeight.medium}",
+        "lineHeight": "{typography.lineHeight.base}",
+        "letterSpacing": "{typography.letterSpacing.normal}"
+      },
+      "caption": {
+        "fontFamily": "{typography.fontFamily.mono}",
+        "fontSize": "{typography.fontSize.xs}",
+        "fontWeight": "{typography.fontWeight.regular}",
+        "lineHeight": "{typography.lineHeight.base}",
+        "letterSpacing": "{typography.letterSpacing.wide}"
+      },
+      "button": {
+        "fontFamily": "{typography.fontFamily.mono}",
+        "fontSize": "{typography.fontSize.sm}",
+        "fontWeight": "{typography.fontWeight.medium}",
+        "lineHeight": "{typography.lineHeight.none}",
+        "letterSpacing": "{typography.letterSpacing.wide}"
+      }
+    }
+  },
+  "colors": {
+    "neutral": {
+      "50": "#F8FAFC",
+      "100": "#EEF1F6",
+      "200": "#D7DCE6",
+      "300": "#94A3B8",
+      "400": "#7C88A0",
+      "500": "#5D6478",
+      "600": "#434A5C",
+      "700": "#2E3346",
+      "750": "#262C40",
+      "800": "#1E2333",
+      "850": "#161A2D",
+      "900": "#0B0D16",
+      "950": "#070810"
+    },
+    "accent": {
+      "400": "#6E92FF",
+      "500": "#4F7CFF",
+      "600": "#3F63D6",
+      "700": "#324FAD",
+      "800": "#2B3A66",
+      "900": "#1B2440"
+    },
+    "functional": {
+      "positive": "#34C77B",
+      "caution": "#EAB23E",
+      "critical": "#F0654B"
+    },
+    "alpha": {
+      "ink-05": "rgba(11,13,22,0.05)",
+      "ink-20": "rgba(11,13,22,0.20)",
+      "ink-40": "rgba(11,13,22,0.40)",
+      "ink-70": "rgba(11,13,22,0.70)",
+      "ink-90": "rgba(11,13,22,0.90)",
+      "light-05": "rgba(248,250,252,0.05)",
+      "light-08": "rgba(248,250,252,0.08)",
+      "light-14": "rgba(248,250,252,0.14)",
+      "light-28": "rgba(248,250,252,0.28)"
+    }
+  },
+  "spacing": {
+    "0": "0px",
+    "px": "1px",
+    "2xs": "4px",
+    "xs": "8px",
+    "sm": "16px",
+    "md": "24px",
+    "lg": "32px",
+    "xl": "40px",
+    "2xl": "56px",
+    "3xl": "72px",
+    "4xl": "96px",
+    "5xl": "120px",
+    "6xl": "160px",
+    "7xl": "200px"
+  },
+  "grid": {
+    "columns": {
+      "mobile": 4,
+      "tablet": 8,
+      "desktop": 12
+    },
+    "gutter": {
+      "mobile": "{spacing.sm}",
+      "tablet": "{spacing.md}",
+      "desktop": "{spacing.lg}"
+    },
+    "margin": {
+      "mobile": "{spacing.md}",
+      "tablet": "{spacing.xl}",
+      "desktop": "{spacing.2xl}"
+    },
+    "columnGap": "{spacing.md}",
+    "rowGap": "{spacing.lg}"
+  },
+  "layout": {
+    "container": {
+      "sm": "640px",
+      "md": "768px",
+      "lg": "1024px",
+      "xl": "1280px",
+      "2xl": "1440px",
+      "max": "1440px",
+      "prose": "680px",
+      "narrow": "560px"
+    },
+    "padding": {
+      "inline": "clamp(20px, 5vw, 64px)"
+    },
+    "section": {
+      "paddingBlock": {
+        "compact": "{spacing.4xl}",
+        "default": "{spacing.5xl}",
+        "spacious": "{spacing.6xl}"
+      },
+      "gap": {
+        "default": "{spacing.3xl}",
+        "large": "{spacing.4xl}"
+      }
+    },
+    "content": {
+      "maxWidthText": "680px",
+      "maxWidthMeasure": "72ch",
+      "maxWidthHeadline": "19ch"
+    }
+  },
+  "radius": {
+    "none": "0px",
+    "xs": "6px",
+    "sm": "10px",
+    "md": "14px",
+    "lg": "18px",
+    "xl": "24px",
+    "pill": "999px",
+    "circle": "50%"
+  },
+  "borders": {
+    "width": {
+      "none": "0px",
+      "hairline": "1px",
+      "thin": "1px",
+      "medium": "2px",
+      "thick": "3px"
+    },
+    "style": {
+      "solid": "solid",
+      "dashed": "dashed"
+    },
+    "presets": {
+      "hairline": {
+        "width": "{borders.width.hairline}",
+        "style": "{borders.style.solid}",
+        "color": "{theme.semantic.border.default}"
+      },
+      "subtle": {
+        "width": "{borders.width.hairline}",
+        "style": "{borders.style.solid}",
+        "color": "{theme.semantic.border.subtle}"
+      },
+      "accentLeft": {
+        "width": "{borders.width.medium}",
+        "style": "{borders.style.solid}",
+        "color": "{theme.semantic.border.focus}"
+      }
+    }
+  },
+  "shadows": {
+    "none": "none",
+    "xs": "0 1px 2px rgba(4,5,9,0.30)",
+    "sm": "0 4px 12px rgba(4,5,9,0.35)",
+    "md": "0 12px 30px -8px rgba(4,5,9,0.45)",
+    "lg": "0 30px 80px -20px rgba(4,5,9,0.55)",
+    "xl": "0 40px 120px -30px rgba(4,5,9,0.70)",
+    "focus": "0 0 0 2px {theme.semantic.background.base}, 0 0 0 4px {theme.semantic.border.focus}"
+  },
+  "opacity": {
+    "0": 0,
+    "5": 0.05,
+    "10": 0.1,
+    "20": 0.2,
+    "40": 0.4,
+    "60": 0.6,
+    "72": 0.72,
+    "85": 0.85,
+    "100": 1,
+    "disabled": 0.4,
+    "muted": 0.6,
+    "hoverIdle": 0.72
+  },
+  "blur": {
+    "none": "0px",
+    "sm": "4px",
+    "md": "8px",
+    "lg": "16px",
+    "load": "8px"
+  },
+  "motion": {
+    "duration": {
+      "instant": "150ms",
+      "fast": "250ms",
+      "base": "400ms",
+      "slow": "700ms",
+      "slower": "800ms",
+      "cinematic": "1200ms",
+      "cinematic-long": "2000ms"
+    },
+    "easing": {
+      "smooth": "cubic-bezier(0.22, 1, 0.36, 1)",
+      "in-out-soft": "cubic-bezier(0.65, 0, 0.35, 1)",
+      "linear": "linear"
+    },
+    "delay": {
+      "none": "0ms",
+      "short": "100ms",
+      "medium": "200ms",
+      "long": "400ms"
+    },
+    "stagger": {
+      "step": "100ms",
+      "stepMin": "80ms",
+      "stepMax": "120ms",
+      "cap": 5
+    },
+    "reveal": {
+      "offsetY": "22px",
+      "threshold": 0.12,
+      "rootMargin": "0px 0px -8% 0px",
+      "duration": "{motion.duration.slow}",
+      "easing": "{motion.easing.smooth}",
+      "once": true
+    },
+    "hover": {
+      "duration": "{motion.duration.fast}",
+      "easing": "{motion.easing.smooth}",
+      "scale": 1.035,
+      "lift": "-3px"
+    },
+    "pageTransition": {
+      "duration": "{motion.duration.base}",
+      "easing": "{motion.easing.smooth}",
+      "type": "fade"
+    },
+    "imageLoad": {
+      "duration": "{motion.duration.cinematic}",
+      "easing": "{motion.easing.smooth}",
+      "fromBlur": "{blur.load}",
+      "fromBrightness": 0.5
+    },
+    "reducedMotion": {
+      "duration": "0.001ms",
+      "iterationCount": 1,
+      "disableParallax": true,
+      "disableAutoplay": true,
+      "revealToFinalState": true
+    }
+  },
+  "transitions": {
+    "colors": "color {motion.duration.fast} {motion.easing.smooth}, background-color {motion.duration.fast} {motion.easing.smooth}, border-color {motion.duration.fast} {motion.easing.smooth}",
+    "opacity": "opacity {motion.duration.fast} {motion.easing.smooth}",
+    "transform": "transform {motion.duration.fast} {motion.easing.smooth}",
+    "all-fast": "all {motion.duration.fast} {motion.easing.smooth}",
+    "reveal": "opacity {motion.duration.slow} {motion.easing.smooth}, transform {motion.duration.slow} {motion.easing.smooth}",
+    "image": "filter {motion.duration.cinematic} {motion.easing.smooth}"
+  },
+  "breakpoints": {
+    "xs": "0px",
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "2xl": "1440px",
+    "ranges": {
+      "mobile": "(max-width: 639px)",
+      "tablet": "(min-width: 640px) and (max-width: 1023px)",
+      "desktop": "(min-width: 1024px)"
+    }
+  },
+  "zIndex": {
+    "hide": -1,
+    "base": 0,
+    "raised": 10,
+    "overlay": 20,
+    "sticky": 30,
+    "banner": 40,
+    "dropdown": 50,
+    "modal": 100,
+    "popover": 150,
+    "toast": 200,
+    "tooltip": 250,
+    "max": 999
+  },
+  "icons": {
+    "library": "line",
+    "strokeWidth": "1.5px",
+    "style": "outline",
+    "size": {
+      "xs": "14px",
+      "sm": "16px",
+      "md": "20px",
+      "lg": "24px",
+      "xl": "32px"
+    },
+    "color": {
+      "default": "{theme.semantic.text.secondary}",
+      "strong": "{theme.semantic.text.primary}",
+      "accent": "{theme.semantic.text.accent}"
+    },
+    "constraints": {
+      "allowFilled": false,
+      "allowDuotone": false,
+      "allowBrandLogos": false
+    }
+  },
+  "images": {
+    "aspectRatio": {
+      "portrait": "3 / 4",
+      "poster": "3 / 4",
+      "landscape": "16 / 9",
+      "square": "1 / 1",
+      "wide": "21 / 9",
+      "device": "9 / 19.5"
+    },
+    "radius": {
+      "default": "{radius.lg}",
+      "media": "{radius.md}",
+      "fullBleed": "{radius.none}"
+    },
+    "objectFit": {
+      "default": "cover",
+      "contain": "contain"
+    },
+    "objectPosition": {
+      "default": "center",
+      "top": "top center",
+      "portraitFocus": "center 25%"
+    },
+    "loading": {
+      "priority": "eager",
+      "default": "lazy",
+      "aboveFold": "eager",
+      "belowFold": "lazy"
+    },
+    "grade": {
+      "cinematicFilter": "grayscale(45%) contrast(1.05) brightness(0.62)",
+      "softFilter": "grayscale(20%)"
+    },
+    "overlay": {
+      "scrimBottom": "linear-gradient(180deg, rgba(11,13,22,0) 0%, rgba(11,13,22,0.55) 55%, rgba(7,8,16,0.92) 100%)",
+      "scrimEven": "{colors.alpha.ink-40}"
+    },
+    "format": {
+      "preferred": ["avif", "webp"],
+      "fallback": "jpeg"
+    }
+  },
+  "accessibility": {
+    "focusRing": {
+      "width": "2px",
+      "style": "solid",
+      "color": "{theme.semantic.border.focus}",
+      "offset": "3px",
+      "shadow": "{shadows.focus}",
+      "visibleOnKeyboardOnly": true
+    },
+    "contrast": {
+      "bodyMinimum": 4.5,
+      "largeTextMinimum": 3,
+      "uiComponentMinimum": 3,
+      "standard": "WCAG 2.1 AA"
+    },
+    "touchTarget": {
+      "minSize": "44px",
+      "minSpacing": "8px"
+    },
+    "motion": {
+      "respectPrefersReducedMotion": true,
+      "reducedBehavior": "{motion.reducedMotion}"
+    },
+    "typography": {
+      "minBodyFontSize": "15px",
+      "maxLineLength": "72ch",
+      "allowUserZoom": true
+    },
+    "focusOrder": "dom",
+    "skipToContent": true
+  }
+}
