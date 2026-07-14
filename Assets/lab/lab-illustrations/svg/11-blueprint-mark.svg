@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" fill="none" role="img" aria-label="Blueprint mark">
+<title>Blueprint mark</title>
+<g stroke-linecap="round" stroke-linejoin="round">
+<circle cx="600" cy="400" r="210" stroke="currentColor" stroke-width="1" opacity="0.2" fill="none"/>
+<circle cx="600" cy="400" r="150" stroke="currentColor" stroke-width="1" opacity="0.1" fill="none"/>
+<path d="M600,280 L704,340 L704,460 L600,520 L496,460 L496,340 Z" stroke="#6366F1" stroke-width="2" opacity="0.9" fill="none"/>
+<line x1="600" y1="280" x2="600" y2="400" stroke="#6366F1" stroke-width="1.5" opacity="0.62"/>
+<line x1="600" y1="400" x2="704" y2="460" stroke="#6366F1" stroke-width="1.5" opacity="0.62"/>
+<line x1="600" y1="400" x2="496" y2="460" stroke="#6366F1" stroke-width="1.5" opacity="0.62"/>
+<path d="M600,280 L704,340 L704,460 L600,400 Z" fill="#6366F1" fill-opacity="0.10"/>
+<path d="M600,280 L496,340 L496,460 L600,400 Z" fill="#6366F1" fill-opacity="0.05"/>
+<circle cx="600" cy="280" r="4" fill="#6366F1" opacity="0.9"/>
+<circle cx="704" cy="340" r="4" fill="#6366F1" opacity="0.9"/>
+<circle cx="704" cy="460" r="4" fill="#6366F1" opacity="0.9"/>
+<circle cx="600" cy="520" r="4" fill="#6366F1" opacity="0.9"/>
+<circle cx="496" cy="460" r="4" fill="#6366F1" opacity="0.9"/>
+<circle cx="496" cy="340" r="4" fill="#6366F1" opacity="0.9"/>
+<circle cx="600" cy="400" r="5" fill="#818CF8" opacity="0.9"/>
+<line x1="804.0" y1="400.0" x2="818.0" y2="400.0" stroke="#6366F1" stroke-width="1" opacity="0.62"/>
+<line x1="776.6691823720255" y1="502.0" x2="788.7935380250076" y2="509.0" stroke="currentColor" stroke-width="1" opacity="0.38"/>
+<line x1="702.0" y1="576.6691823720255" x2="709.0" y2="588.7935380250076" stroke="currentColor" stroke-width="1" opacity="0.38"/>
+<line x1="600.0" y1="604.0" x2="600.0" y2="618.0" stroke="#6366F1" stroke-width="1" opacity="0.62"/>
+<line x1="498.00000000000006" y1="576.6691823720255" x2="491.00000000000006" y2="588.7935380250076" stroke="currentColor" stroke-width="1" opacity="0.38"/>
+<line x1="423.3308176279745" y1="502.0" x2="411.20646197499235" y2="509.0" stroke="currentColor" stroke-width="1" opacity="0.38"/>
+<line x1="396.0" y1="400.0" x2="382.0" y2="400.0" stroke="#6366F1" stroke-width="1" opacity="0.62"/>
+<line x1="423.3308176279745" y1="298.0" x2="411.2064619749924" y2="291.0" stroke="currentColor" stroke-width="1" opacity="0.38"/>
+<line x1="497.9999999999999" y1="223.33081762797457" x2="490.9999999999999" y2="211.20646197499244" stroke="currentColor" stroke-width="1" opacity="0.38"/>
+<line x1="600.0" y1="196.0" x2="600.0" y2="182.0" stroke="#6366F1" stroke-width="1" opacity="0.62"/>
+<line x1="702.0" y1="223.33081762797454" x2="709.0" y2="211.20646197499238" stroke="currentColor" stroke-width="1" opacity="0.38"/>
+<line x1="776.6691823720255" y1="297.9999999999999" x2="788.7935380250076" y2="290.9999999999999" stroke="currentColor" stroke-width="1" opacity="0.38"/>
+<text x="600" y="668" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="12" font-weight="400" letter-spacing="0.22em" fill="currentColor" opacity="0.62" text-anchor="middle">THE LAB</text>
+</g>
+</svg>

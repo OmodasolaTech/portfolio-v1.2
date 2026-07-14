@@ -3,6 +3,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { Hero } from "@/components/Hero";
 import { About } from "@/components/About";
 import { SelectedWork } from "@/components/SelectedWork";
+import { Lab } from "@/components/Lab";
 
 export default function HomePage() {
   return (
@@ -24,6 +25,7 @@ export default function HomePage() {
         <About />
       </div>
       <SelectedWork />
+      <Lab />
     </main>
   );
 }

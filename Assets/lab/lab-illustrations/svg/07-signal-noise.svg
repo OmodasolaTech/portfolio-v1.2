@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" fill="none" role="img" aria-label="Signal and noise">
+<title>Signal and noise</title>
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M0,350.7 L10,318.2 L20,468.1 L30,324.0 L40,454.8 L50,415.2 L60,338.8 L70,449.7 L80,329.2 L90,417.6 L100,321.8 L110,316.7 L120,382.1 L130,460.5 L140,295.2 L150,309.7 L160,389.9 L170,452.3 L180,375.2 L190,341.5 L200,459.5 L210,287.4 L220,449.2 L230,353.1 L240,337.4 L250,343.2 L260,385.3 L270,477.8 L280,376.6 L290,444.5 L300,453.4 L310,409.7 L320,432.6 L330,355.5 L340,349.9 L350,364.7 L360,423.4 L370,382.1 L380,361.5 L390,391.9 L400,372.0 L410,351.9 L420,411.2 L430,401.1 L440,352.5 L450,393.6 L460,393.2 L470,434.8 L480,424.4 L490,385.5 L500,456.4 L510,378.6 L520,408.8 L530,439.6 L540,387.4 L550,414.6 L560,376.5 L570,423.0 L580,426.2 L590,407.9 L600,425.1 L610,382.8 L620,405.3 L630,396.3 L640,393.8 L650,385.8 L660,408.0 L670,414.0 L680,390.1 L690,401.9 L700,374.6 L710,407.9 L720,407.5 L730,424.2 L740,418.1 L750,397.6 L760,402.6 L770,413.2 L780,390.4 L790,404.8 L800,394.7 L810,392.4 L820,389.9 L830,407.9 L840,390.1 L850,392.2 L860,394.9 L870,404.5 L880,388.0 L890,395.4 L900,397.4 L910,403.2 L920,402.4 L930,403.4 L940,396.1 L950,398.6 L960,398.7 L970,404.7 L980,405.5 L990,398.4 L1000,398.9 L1010,399.5 L1020,399.6 L1030,400.9 L1040,401.2 L1050,399.5 L1060,398.4 L1070,399.8 L1080,399.6 L1090,400.0 L1100,400.6 L1110,400.0 L1120,399.8 L1130,399.9 L1140,400.0 L1150,399.7 L1160,400.1 L1170,400.0 L1180,400.0 L1190,400.0 L1200,400.0" stroke="currentColor" stroke-width="1" opacity="0.38" fill="none"/>
+<path d="M0,400 C300,400 500,400 1200,400" stroke="#6366F1" stroke-width="2" opacity="0.9" fill="none"/>
+<line x1="760" y1="250" x2="760" y2="550" stroke="currentColor" stroke-width="1" opacity="0.2" stroke-dasharray="4 6"/>
+<text x="776" y="240" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="10" font-weight="400" letter-spacing="0.06em" fill="#6366F1" opacity="0.62" text-anchor="start">CLARITY</text>
+<circle cx="760" cy="400" r="5" fill="#6366F1" opacity="0.9"/>
+<text x="30" y="230" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="10" font-weight="400" letter-spacing="0.06em" fill="currentColor" opacity="0.38" text-anchor="start">NOISE</text>
+</g>
+</svg>

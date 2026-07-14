@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" fill="none" role="img" aria-label="Constraint box">
+<title>Constraint box</title>
+<g stroke-linecap="round" stroke-linejoin="round">
+<rect x="340" y="220" width="520" height="360" rx="2" stroke="currentColor" stroke-width="2" opacity="0.62" fill="none"/>
+<line x1="340" y1="220" x2="374" y2="220" stroke="#6366F1" stroke-width="2" opacity="0.9"/>
+<line x1="340" y1="220" x2="340" y2="254" stroke="#6366F1" stroke-width="2" opacity="0.9"/>
+<line x1="860" y1="220" x2="826" y2="220" stroke="#6366F1" stroke-width="2" opacity="0.9"/>
+<line x1="860" y1="220" x2="860" y2="254" stroke="#6366F1" stroke-width="2" opacity="0.9"/>
+<line x1="340" y1="580" x2="374" y2="580" stroke="#6366F1" stroke-width="2" opacity="0.9"/>
+<line x1="340" y1="580" x2="340" y2="546" stroke="#6366F1" stroke-width="2" opacity="0.9"/>
+<line x1="860" y1="580" x2="826" y2="580" stroke="#6366F1" stroke-width="2" opacity="0.9"/>
+<line x1="860" y1="580" x2="860" y2="546" stroke="#6366F1" stroke-width="2" opacity="0.9"/>
+<line x1="270" y1="400.0" x2="326" y2="400.0" stroke="currentColor" stroke-width="1.5" opacity="0.38"/>
+<line x1="326" y1="400.0" x2="317.18742022898374" y2="393.41680641485647" stroke="#6366F1" stroke-width="1.5" opacity="0.62"/>
+<line x1="326" y1="400.0" x2="317.18742022898374" y2="406.58319358514353" stroke="#6366F1" stroke-width="1.5" opacity="0.62"/>
+<line x1="930" y1="400.0" x2="874" y2="400.0" stroke="currentColor" stroke-width="1.5" opacity="0.38"/>
+<line x1="874" y1="400.0" x2="882.8125797710163" y2="406.58319358514353" stroke="#6366F1" stroke-width="1.5" opacity="0.62"/>
+<line x1="874" y1="400.0" x2="882.8125797710163" y2="393.41680641485647" stroke="#6366F1" stroke-width="1.5" opacity="0.62"/>
+<line x1="600.0" y1="150" x2="600.0" y2="206" stroke="currentColor" stroke-width="1.5" opacity="0.38"/>
+<line x1="600.0" y1="206" x2="606.5831935851435" y2="197.18742022898374" stroke="#6366F1" stroke-width="1.5" opacity="0.62"/>
+<line x1="600.0" y1="206" x2="593.4168064148565" y2="197.18742022898374" stroke="#6366F1" stroke-width="1.5" opacity="0.62"/>
+<line x1="600.0" y1="650" x2="600.0" y2="594" stroke="currentColor" stroke-width="1.5" opacity="0.38"/>
+<line x1="600.0" y1="594" x2="593.4168064148565" y2="602.8125797710163" stroke="#6366F1" stroke-width="1.5" opacity="0.62"/>
+<line x1="600.0" y1="594" x2="606.5831935851435" y2="602.8125797710163" stroke="#6366F1" stroke-width="1.5" opacity="0.62"/>
+<circle cx="600.0" cy="400.0" r="58" stroke="#6366F1" stroke-width="2" opacity="0.9" fill="#6366F1" fill-opacity="0.1"/>
+<circle cx="600.0" cy="400.0" r="6" fill="#6366F1" opacity="0.9"/>
+<text x="600.0" y="496.0" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="10" font-weight="400" letter-spacing="0.06em" fill="currentColor" opacity="0.62" text-anchor="middle">THE ONLY WAY THROUGH</text>
+</g>
+</svg>

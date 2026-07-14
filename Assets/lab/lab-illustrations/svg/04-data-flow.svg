@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" fill="none" role="img" aria-label="Data flow">
+<title>Data flow</title>
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M180,400 C290.0,400 290.0,240 400,240" stroke="#6366F1" stroke-width="2" opacity="0.62" fill="none"/>
+<path d="M180,400 C290.0,400 290.0,560 400,560" stroke="currentColor" stroke-width="1" opacity="0.2" fill="none" stroke-dasharray="5 6"/>
+<path d="M400,240 C520.0,240 520.0,400 640,400" stroke="#6366F1" stroke-width="2" opacity="0.62" fill="none"/>
+<path d="M400,560 C520.0,560 520.0,400 640,400" stroke="currentColor" stroke-width="1" opacity="0.2" fill="none" stroke-dasharray="5 6"/>
+<path d="M640,400 C760.0,400 760.0,260 880,260" stroke="#6366F1" stroke-width="2" opacity="0.62" fill="none"/>
+<path d="M640,400 C760.0,400 760.0,540 880,540" stroke="currentColor" stroke-width="1" opacity="0.2" fill="none" stroke-dasharray="5 6"/>
+<path d="M880,260 C970.0,260 970.0,400 1060,400" stroke="#6366F1" stroke-width="2" opacity="0.62" fill="none"/>
+<path d="M880,540 C970.0,540 970.0,400 1060,400" stroke="currentColor" stroke-width="1" opacity="0.2" fill="none" stroke-dasharray="5 6"/>
+<circle cx="180" cy="400" r="12" stroke="#6366F1" stroke-width="2" opacity="0.9" fill="none"/>
+<circle cx="180" cy="400" r="3.5" fill="#6366F1" opacity="0.9"/>
+<circle cx="400" cy="240" r="12" stroke="#6366F1" stroke-width="2" opacity="0.9" fill="none"/>
+<circle cx="400" cy="240" r="3.5" fill="#6366F1" opacity="0.9"/>
+<circle cx="400" cy="560" r="9" stroke="currentColor" stroke-width="1.5" opacity="0.38" fill="none"/>
+<circle cx="640" cy="400" r="12" stroke="#6366F1" stroke-width="2" opacity="0.9" fill="none"/>
+<circle cx="640" cy="400" r="3.5" fill="#6366F1" opacity="0.9"/>
+<circle cx="880" cy="260" r="12" stroke="#6366F1" stroke-width="2" opacity="0.9" fill="none"/>
+<circle cx="880" cy="260" r="3.5" fill="#6366F1" opacity="0.9"/>
+<circle cx="880" cy="540" r="9" stroke="currentColor" stroke-width="1.5" opacity="0.38" fill="none"/>
+<circle cx="1060" cy="400" r="12" stroke="#6366F1" stroke-width="2" opacity="0.9" fill="none"/>
+<circle cx="1060" cy="400" r="3.5" fill="#6366F1" opacity="0.9"/>
+<circle cx="290" cy="318" r="4.5" fill="#818CF8" opacity="0.9"/>
+<circle cx="520" cy="320" r="4.5" fill="#818CF8" opacity="0.9"/>
+<circle cx="760" cy="330" r="4.5" fill="#818CF8" opacity="0.9"/>
+<circle cx="970" cy="330" r="4.5" fill="#818CF8" opacity="0.9"/>
+<text x="180" y="438" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="10" font-weight="400" letter-spacing="0.06em" fill="#6366F1" opacity="0.62" text-anchor="middle">INPUT</text>
+<text x="1060" y="438" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="10" font-weight="400" letter-spacing="0.06em" fill="#6366F1" opacity="0.62" text-anchor="middle">OUTPUT</text>
+</g>
+</svg>

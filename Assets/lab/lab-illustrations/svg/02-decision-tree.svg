@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" fill="none" role="img" aria-label="Decision tree">
+<title>Decision tree</title>
+<g stroke-linecap="round" stroke-linejoin="round">
+<line x1="0" y1="0" x2="0" y2="800" stroke="currentColor" stroke-width="1" opacity="0.1"/>
+<line x1="160" y1="0" x2="160" y2="800" stroke="currentColor" stroke-width="1" opacity="0.1"/>
+<line x1="320" y1="0" x2="320" y2="800" stroke="currentColor" stroke-width="1" opacity="0.1"/>
+<line x1="480" y1="0" x2="480" y2="800" stroke="currentColor" stroke-width="1" opacity="0.1"/>
+<line x1="640" y1="0" x2="640" y2="800" stroke="currentColor" stroke-width="1" opacity="0.1"/>
+<line x1="800" y1="0" x2="800" y2="800" stroke="currentColor" stroke-width="1" opacity="0.1"/>
+<line x1="960" y1="0" x2="960" y2="800" stroke="currentColor" stroke-width="1" opacity="0.1"/>
+<line x1="1120" y1="0" x2="1120" y2="800" stroke="currentColor" stroke-width="1" opacity="0.1"/>
+<line x1="0" y1="0" x2="1200" y2="0" stroke="currentColor" stroke-width="1" opacity="0.1"/>
+<line x1="0" y1="160" x2="1200" y2="160" stroke="currentColor" stroke-width="1" opacity="0.1"/>
+<line x1="0" y1="320" x2="1200" y2="320" stroke="currentColor" stroke-width="1" opacity="0.1"/>
+<line x1="0" y1="480" x2="1200" y2="480" stroke="currentColor" stroke-width="1" opacity="0.1"/>
+<line x1="0" y1="640" x2="1200" y2="640" stroke="currentColor" stroke-width="1" opacity="0.1"/>
+<line x1="0" y1="800" x2="1200" y2="800" stroke="currentColor" stroke-width="1" opacity="0.1"/>
+<path d="M200,400 C320,400 360,240 480,240" stroke="#6366F1" stroke-width="2" opacity="0.9" fill="none"/>
+<path d="M200,400 C320,400 360,560 480,560" stroke="currentColor" stroke-width="1.5" opacity="0.2" fill="none" stroke-dasharray="4 5"/>
+<path d="M480,240 C620,240 660,160 800,160" stroke="currentColor" stroke-width="1.5" opacity="0.2" fill="none" stroke-dasharray="4 5"/>
+<path d="M480,240 C620,240 660,320 800,320" stroke="#6366F1" stroke-width="2" opacity="0.9" fill="none"/>
+<path d="M480,560 C620,560 660,480 800,480" stroke="currentColor" stroke-width="1.5" opacity="0.2" fill="none" stroke-dasharray="4 5"/>
+<path d="M480,560 C620,560 660,640 800,640" stroke="currentColor" stroke-width="1.5" opacity="0.2" fill="none" stroke-dasharray="4 5"/>
+<circle cx="480" cy="560" r="9" stroke="currentColor" stroke-width="1.5" opacity="0.38" fill="none"/>
+<circle cx="800" cy="160" r="9" stroke="currentColor" stroke-width="1.5" opacity="0.38" fill="none"/>
+<circle cx="800" cy="480" r="9" stroke="currentColor" stroke-width="1.5" opacity="0.38" fill="none"/>
+<circle cx="800" cy="640" r="9" stroke="currentColor" stroke-width="1.5" opacity="0.38" fill="none"/>
+<circle cx="200" cy="400" r="13" stroke="#6366F1" stroke-width="2" opacity="0.9" fill="none"/>
+<circle cx="480" cy="240" r="11" stroke="#6366F1" stroke-width="2" opacity="0.9" fill="none"/>
+<circle cx="800" cy="320" r="13" stroke="#6366F1" stroke-width="2" opacity="0.9" fill="#6366F1" fill-opacity="0.1"/>
+<circle cx="800" cy="320" r="4" fill="#6366F1" opacity="0.9"/>
+<text x="186" y="442" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="10" font-weight="400" letter-spacing="0.06em" fill="#6366F1" opacity="0.62" text-anchor="middle">START</text>
+<text x="826" y="324" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="10" font-weight="400" letter-spacing="0.06em" fill="#6366F1" opacity="0.9" text-anchor="start">SHIPPED</text>
+</g>
+</svg>

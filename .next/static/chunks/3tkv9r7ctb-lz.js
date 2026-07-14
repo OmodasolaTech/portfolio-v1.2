@@ -1,1 +1,0 @@
-(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,58443,o=>{o.q("/_next/static/media/logo.1aouy5h1mz--e.svg")}]);

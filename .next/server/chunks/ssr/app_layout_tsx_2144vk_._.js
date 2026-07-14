@@ -1,3 +1,0 @@
-module.exports=[33290,a=>{"use strict";var b=a.i(7997);a.s(["default",0,function({children:a}){return(0,b.jsx)("html",{lang:"en",suppressHydrationWarning:!0,children:(0,b.jsx)("body",{children:a})})},"metadata",0,{title:"Dasola Adebowale",description:"Portfolio of Dasola Adebowale",icons:{icon:["/brand/favicon.svg",{url:"/brand/favicon-512.png",sizes:"512x512",type:"image/png"}],apple:"/brand/apple-touch-icon.png"}}])},70864,a=>{a.n(a.i(33290))}];
-
-//# sourceMappingURL=app_layout_tsx_2144vk_._.js.map

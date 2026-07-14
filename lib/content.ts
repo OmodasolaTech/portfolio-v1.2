@@ -83,8 +83,44 @@ export const siteContent = {
     ],
     cta: "Let's talk",
   },
+  lab: {
+    heading: "Lab",
+    subtitle: "Building in public. One decision at a time.",
+    intro: "I'm documenting my move from Product Design toward Design Engineering — not as a claim that I've arrived, but as a record of what I'm building, breaking, and learning along the way.",
+    modules: [
+      {
+        id: "systems",
+        title: "Thinking in Systems",
+        tag: "systems map",
+        body: "Every feature touches three others. I design for the whole graph, not just the node in front of me.",
+      },
+      {
+        id: "engineering",
+        title: "Design Engineering",
+        tag: "implementation notes",
+        body: "The closer I get to implementation, the better my designs become.",
+      },
+      {
+        id: "ai",
+        title: "AI-assisted Workflow",
+        tag: "process",
+        body: "AI handles breadth. I own depth and every final decision.",
+      },
+      {
+        id: "experiments",
+        title: "Experiments",
+        tag: "prototype sketch",
+        body: "Small bets. Fast loops. Things that might not work.",
+      },
+      {
+        id: "notes",
+        title: "Public Notes",
+        tag: "learning log",
+        body: "I share what I'm learning — not because it's finished, but because the process is the point.",
+      },
+    ],
+  },
   footer: {
-    name: "Dasola Adebowale",
     role: "Founding Product Designer",
     meta: ["Designed by Dasola Adebowale.", "Built with modern web technologies.", "© 2026"],
   },
