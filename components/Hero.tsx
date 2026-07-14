@@ -1,12 +1,13 @@
 import Link from "next/link";
 import { siteContent } from "@/lib/content";
+import { RotatingDescriptor } from "./RotatingDescriptor";
 
 export function Hero() {
   return (
     <section className="hero" aria-label="Hero">
       <div className="hero__foreground">
+        <RotatingDescriptor descriptors={siteContent.hero.descriptors} />
         <div className="hero__scene">
-          <p className="hero__descriptor">{siteContent.hero.descriptor}</p>
           <h1 className="hero__headline">{siteContent.hero.headline}</h1>
           <Link href="#contact" className="hero__cta">
             <span className="hero__cta-label">Let's talk</span>

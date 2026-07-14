@@ -44,6 +44,45 @@ const siteContent = {
             "I believe complexity is inevitable — confusion isn't. Every product I've built has been an exercise in translation: technical into plain, chaotic into structured, ambitious into usable."
         ]
     },
+    work: {
+        heading: "Two products, built from nothing.",
+        subtitle: "Different problems, the same instinct: make the invisible mechanism legible. Hover to see the decision behind each.",
+        subtitleMobile: "Different problems, the same instinct: make the invisible mechanism legible. Tap to view each case study.",
+        projects: [
+            {
+                id: "sitelytics",
+                name: "Sitelytics",
+                roleSentence: "As Product Designer, then Assistant Team Lead — translating technical audits into guidance people act on.",
+                posterInsight: "I turned the loading screen into a moment of reassurance — not decoration.",
+                posterImage: "/assets/images/sitelytics/poster.jpg",
+                videoPoster: "/assets/images/sitelytics-card-poster.jpg",
+                videoSrc: "/assets/video/sitelytics-card.mp4",
+                metaRole: "Product Designer, then Assistant Team Lead",
+                metaScope: "Strategy, research, UX, UI, design system",
+                metaBuilt: "From scratch",
+                metaFocus: "Simplifying technical complexity",
+                accentColor: "#FF7A5C",
+                slug: "/work/sitelytics",
+                cta: "View case study →"
+            },
+            {
+                id: "prinstar",
+                name: "Prinstar",
+                roleSentence: "As Founding Product Designer — designing trust into a three-sided marketplace.",
+                posterInsight: "Once a vendor commits, the timer starts and cannot be undone — accountability, built into the interaction.",
+                posterImage: "/assets/images/prinstar/poster.jpg",
+                videoPoster: "/assets/images/prinstar-card-poster.jpg",
+                videoSrc: "/assets/video/prinstar-card.mp4",
+                metaRole: "Founding Product Designer",
+                metaScope: "Research, discovery, UX, UI, component design, prototyping, developer handoff",
+                metaBuilt: "MVP in ~2 weeks; retained for ongoing work",
+                metaFocus: "Coordinating three user types without overwhelming any of them",
+                accentColor: "#7C93FF",
+                slug: "/work/prinstars",
+                cta: "View case study →"
+            }
+        ]
+    },
     navigation: {
         logo: "Dasola.",
         items: [
