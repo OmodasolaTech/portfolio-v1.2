@@ -102,7 +102,7 @@ const siteContent = {
                 posterInsight: "Once a vendor commits, the timer starts and cannot be undone — accountability, built into the interaction.",
                 posterImage: "/assets/images/prinstar/poster.jpg",
                 videoPoster: "/assets/images/prinstar-card-poster.jpg",
-                videoSrc: "/assets/video/prinstar-card.mp4",
+                videoSrc: "/assets/prinstar/prinstar-card_2.mp4",
                 accentColor: "#7C93FF",
                 slug: "/work/prinstars",
                 cta: "View case study →"
